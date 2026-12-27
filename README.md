@@ -17,8 +17,8 @@ The plugin JAR is generated at `target/MiP-Charge-1.0.0.jar`. GitHub Actions bui
 ## Gameplay
 - Right-click terminal 1 to start the shared challenge.
 - The four terminals must be completed in order: 1 → 2 → 3 → 4.
-- Each terminal has three memory stages. Each stage displays a three-node sequence; players reproduce it by clicking the colored nodes in the inventory GUI.
-- Number of available nodes per terminal: 4, 5, 5, and 6.
+- Each terminal has three memory stages. Each stage displays a three-node sequence; players reproduce it by clicking the glowing nodes in the inventory GUI in the exact order shown.
+- Available nodes per terminal: 3 for terminal 1, 4 for terminals 2 and 3, and 5 for terminal 4.
 - All players share one sequence and one progress state, so different players can operate different physical terminals.
 - Completing a terminal opens the next terminal. The team has five seconds to right-click that next physical terminal and begin; otherwise the entire challenge fails and resets to terminal 1.
 - Any incorrect input fails and resets the challenge.
