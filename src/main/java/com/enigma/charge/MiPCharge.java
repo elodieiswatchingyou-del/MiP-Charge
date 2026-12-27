@@ -73,9 +73,11 @@ public final class MiPCharge extends JavaPlugin implements Listener, CommandExec
         if (id == 0) return;
         e.setCancelled(true);
         Player p = e.getPlayer();
+        boolean newlyStarted = false;
         if (!running) {
             if (id != 1) { p.sendMessage("§e[充能系统] 当前终端尚未开放，请从1号终端开始。"); return; }
             startChallenge(p);
+            newlyStarted = true;
         }
         if (waitingForNext) {
             if (id != terminal) { p.sendMessage("§e[充能系统] 当前终端尚未开放，请等待前序充能完成。"); return; }
@@ -90,6 +92,7 @@ public final class MiPCharge extends JavaPlugin implements Listener, CommandExec
         }
         participants.add(p.getUniqueId());
         openGame(p);
+        if (newlyStarted) beginMiniStage();
     }
 
     private int terminalAt(Location l) {
