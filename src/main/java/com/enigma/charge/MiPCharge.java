@@ -110,7 +110,8 @@ public final class MiPCharge extends JavaPlugin implements Listener, CommandExec
         broadcast("§b[充能系统] 四组终端充能程序启动。请按提示完成记忆序列。");
     }
 
-    private int choicesFor(int round) { return switch (round) { case 1 -> 4; case 2,3 -> 5; default -> 6; }; }
+    // Available memory nodes: terminal 1 = 3, terminals 2-3 = 4, terminal 4 = 5.
+    private int choicesFor(int round) { return switch (round) { case 1 -> 3; case 2,3 -> 4; default -> 5; }; }
 
     private void beginMiniStage() {
         if (!running) return;
