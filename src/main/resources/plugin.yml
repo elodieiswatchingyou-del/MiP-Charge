@@ -1,0 +1,15 @@
+name: MiP-Charge
+version: 1.0.0
+main: com.enigma.charge.MiPCharge
+api-version: '1.21'
+author: Enigma
+description: Cooperative four-terminal memory charging puzzle.
+commands:
+  charge:
+    description: Manage MiP-Charge terminals and challenge.
+    usage: /charge <bind|unbind|status|reset|last>
+    permission: mipcharge.admin
+permissions:
+  mipcharge.admin:
+    description: Manage MiP-Charge.
+    default: op
